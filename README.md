@@ -1,5 +1,7 @@
 # Blog Platform
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fblog-platform-181717?style=flat-square&logo=github)](https://github.com/kalyan870/blog-platform) [![Primary language](https://img.shields.io/badge/Primary%20language-JavaScript-2563eb?style=flat-square)](https://github.com/kalyan870/blog-platform) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://blog-platform-teal-mu.vercel.app)
+
 BlogVerse is a full-stack publishing app with public reading, member-authored posts, and comments. Clerk owns user identity, the Express API validates session tokens, and Neon stores durable posts and comments. It has no upload workflow, so it does not add object storage.
 **Live link:** [https://blog-platform-teal-mu.vercel.app](https://blog-platform-teal-mu.vercel.app)
 
